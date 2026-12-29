@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة tiledb للغة APL
 
 قاعدة TileDB. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tiledb`.
